@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+  --color-obsidian: #0f1014;
+  --color-obsidian-soft: #14161d;
+  --color-surface: #191b23;
+  --color-surface-hover: #212430;
+  --color-border-subtle: #262a37;
+  --color-gold: #ffc20a;
+  --color-gold-hover: #ffd13b;
+  --color-tradeshield: #00c853;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #0f1014;
+  color: #f4f5f7;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(255, 194, 10, 0.28);
+  color: #ffffff;
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f1014;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2e3d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4357;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.gold-glow {
+  box-shadow: 0 0 28px -6px rgba(255, 194, 10, 0.35);
+}
+
+.emerald-glow {
+  box-shadow: 0 0 24px -6px rgba(0, 200, 83, 0.35);
+}
