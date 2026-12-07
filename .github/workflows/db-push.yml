@@ -15,6 +15,6 @@ jobs:
         with:
           node-version: 22
       - run: npm install
-      - run: npx drizzle-kit push --force --url="${{ secrets.DATABASE_URL }}"
+      - run: npx drizzle-kit push --force --dialect=postgresql --schema=./src/db/schema.ts --url="${{ secrets.DATABASE_URL }}"
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
